@@ -21,7 +21,7 @@
         body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; background-color: #080808; background-image: radial-gradient(circle at top, #161616 0%, #080808 70%); color: #e5e5e5; line-height: 1.7; margin: 0; padding: 0; min-height: 100vh; display: flex; flex-direction: column; justify-content: center; }
         .container { width: 100%; max-width: 1300px; margin: 0 auto; background-color: #121212; box-shadow: 0 20px 50px rgba(0,0,0,0.8); border: 1px solid rgba(255, 255, 255, 0.03); overflow: hidden; transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1); }
         @media (min-width: 768px) { .container { margin: 40px auto; border-radius: 12px; } }
-        .header { background-color: #000000; color: #ffffff; padding: 40px 20px; text-align: center; border-bottom: 1px solid rgba(255, 69, 0, 0.2); color: #b3b3b3 !important; }
+        .header { background-color: #000000; color: #ffffff; padding: 40px 20px; text-align: center; border-bottom: 1px solid rgba(255, 69, 0, 0.25); color: #b3b3b3 !important; }
         .header h1 { font-family: 'Lemon/Milk light', sans-serif; margin: 0; font-size: clamp(24px, 5vw, 36px); letter-spacing: 4px; background: linear-gradient(to right, #FF4500, #FF4500); -webkit-background-clip: text; -webkit-text-fill-color: transparent; text-shadow: 0 2px 10px rgba(255, 69, 0, 0.15); }
         .header p { margin: 10px 0 0; font-size: clamp(11px, 2.5vw, 15px); color: #a3a3a3; letter-spacing: 2px; text-transform: uppercase; }
         
@@ -70,6 +70,111 @@
         .btn-youtube:hover { box-shadow: 0 0 22px rgba(255, 0, 0, 0.4), 0 8px 25px rgba(0, 0, 0, 0.5); filter: brightness(1.1); }
         .btn-insta { background: linear-gradient(135deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); }
         .btn-insta:hover { box-shadow: 0 0 22px rgba(220, 39, 67, 0.45), 0 8px 25px rgba(0, 0, 0, 0.5); filter: brightness(1.08); }
+        
+        .concert-card {
+            background: linear-gradient(135deg, rgba(20, 20, 20, 0.95) 0%, rgba(10, 10, 10, 0.98) 100%);
+            border: 1px solid rgba(255, 69, 0, 0.3);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.7), 0 0 15px rgba(255, 69, 0, 0.05);
+            border-radius: 12px;
+            padding: 25px;
+            margin-top: 40px;
+            margin-bottom: 40px;
+        }
+        .concert-flex {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+            align-items: center;
+        }
+        @media (min-width: 600px) {
+            .concert-flex {
+                flex-direction: row;
+                align-items: center;
+                text-align: left;
+            }
+        }
+        .concert-poster-wrapper {
+            flex-shrink: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .concert-poster {
+            width: 100%;
+            max-width: 170px;
+            border-radius: 8px;
+            border: 2px solid rgba(255, 69, 0, 0.4);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s ease;
+        }
+        .concert-poster:hover {
+            transform: scale(1.04) rotate(1deg);
+            border-color: #FF4500;
+        }
+        .concert-details {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        .concert-badge {
+            display: inline-block;
+            align-self: flex-start;
+            background-color: rgba(255, 69, 0, 0.15);
+            color: #FF4500;
+            font-size: 10px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            padding: 5px 12px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 69, 0, 0.3);
+        }
+        @media (max-width: 599px) {
+            .concert-badge {
+                align-self: center;
+            }
+            .concert-details {
+                text-align: center;
+                align-items: center;
+            }
+        }
+        .concert-title {
+            font-family: 'Lemon/Milk light', sans-serif;
+            font-size: clamp(20px, 3vw, 24px);
+            color: #ffffff;
+            margin: 0;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+        .concert-subtitle {
+            font-size: clamp(14px, 1.8vw, 17px);
+            color: #FF4500;
+            margin: 0;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+        .concert-info-list {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            margin-top: 5px;
+        }
+        .concert-info-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: #cccccc;
+            font-size: 14px;
+        }
+        .concert-info-item i {
+            color: #FF4500;
+            font-size: 16px;
+            width: 20px;
+            text-align: center;
+        }
+        
         .footer { background-color: #0b0b0b; padding: 50px 30px; text-align: center; font-size: 14px; color: #888888; border-top: 4px solid #FF4500; }
         .footer-promo { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: clamp(10px, 2.2vw, 12px); font-weight: 300; letter-spacing: 4px; text-transform: uppercase; color: rgba(255, 255, 255, 0.8); margin: 0 auto 25px auto; max-width: 90%; text-shadow: none; line-height: 1.6; }
         .social-icons { margin-bottom: 25px; }
@@ -116,6 +221,7 @@
                         Tu navegador no soporta la reproducción de video.
                     </video>
                 </div>
+                
                 <div class="proposal-section">
                     <h2 class="section-title">PROPUESTA TÉCNICA Y ECONÓMICA (RIDER / DOSSIER) 2026</h2>
                     <p class="section-subtitle">LOS MONOS | CONTRATACIÓN DIRECTA</p>
@@ -144,7 +250,7 @@
                             </div>
                             <div class="card-body">
                                 <p><strong>Pequeños Eventos / Autonomía:</strong> Para eventos de pequeño formato, la banda dispone de equipamiento propio completo consistente en equipo de voces (P.A.), mesa de mezclas y 2 monitores.</p>
-                                <p><strong>Grandes Eventos / Necesidades de Producción:</strong> Para eventos de gran formato, festivales o escenarios de mayor concurrencia, el organizador deberá aportar la infraestructura necesaria. Para este fin, la banda requiere: <span class="highlight-text"> Microfonía completa ( 4 voces ),  2 líneas adicionales ( Input List 2: Guitarra Acustica, Secuencias/Teclados ), 5 monitores, sistema de P.A. adecuado al recinto y técnico de sonido</span>.</p>
+                                <p><strong>Grandes Eventos / Necesidades de Production:</strong> Para eventos de gran formato, festivales o escenarios de mayor concurrencia, el organizador deberá aportar la infraestructura necesaria. Para este fin, la banda requiere: <span class="highlight-text"> Microfonía completa ( 4 voces ),  2 líneas adicionales ( Input List 2: Guitarra Acustica, Secuencias/Teclados ), 5 monitores, sistema de P.A. adecuado al recinto y técnico de sonido</span>.</p>
                             </div>
                         </div>
                         <!-- Card 3: Condiciones Económicas -->
@@ -170,6 +276,7 @@
                 <p>Un saludo y ¡mucho ruido!</p>
                 <p style="color: #FF4500; font-size: 1.1em; margin-bottom: 35px;"><strong>LOSMONOS</strong><br>
                 <span style="font-size: 0.8em; color: #888; text-transform: uppercase; letter-spacing: 1px;">Cantabria, España</span></p>
+                
                 <div class="proposal-card highlight-card" style="margin-top: 40px; margin-bottom: 40px;">
                     <div class="card-header" style="border-bottom: 1px solid rgba(255, 69, 0, 0.25); padding-bottom: 12px; margin-bottom: 20px;">
                         <i class="fa-solid fa-headphones"></i>
@@ -189,6 +296,40 @@
                         </div>
                     </div>
                 </div>
+
+                <!-- NUEVO APARTADO: PRÓXIMOS CONCIERTOS -->
+                <div class="concert-card">
+                    <div class="card-header" style="border-bottom: 1px solid rgba(255, 69, 0, 0.25); padding-bottom: 12px; margin-bottom: 20px;">
+                        <i class="fa-solid fa-calendar-star" style="color: #FF4500;"></i>
+                        <h3 style="margin: 0; font-size: 13px; font-weight: bold; color: #ffffff; letter-spacing: 0.5px; text-transform: uppercase;">PRÓXIMOS CONCIERTOS</h3>
+                    </div>
+                    <div class="concert-flex">
+                        <div class="concert-poster-wrapper">
+                            <img src="https://raw.githubusercontent.com/ivanbueno73-web/losmomos/refs/heads/main/sound-city-2026.webp" alt="Cartel LOSMONOS en Sound City" class="concert-poster" onerror="this.src='https://placehold.co/200x280/000000/FF4500?text=SOUND+CITY+2026';">
+                        </div>
+                        <div class="concert-details">
+                            <span class="concert-badge">FECHA CONFIRMADA</span>
+                            <h4 class="concert-title">LOSMONOS</h4>
+                            <p class="concert-subtitle">SOUND CITY TORRELAVEGA</p>
+                            
+                            <div class="concert-info-list">
+                                <div class="concert-info-item">
+                                    <i class="fa-solid fa-calendar-day"></i>
+                                    <span>Viernes, 21 de Agosto de 2026</span>
+                                </div>
+                                <div class="concert-info-item">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                    <span>Torrelavega, Cantabria</span>
+                                </div>
+                                <div class="concert-info-item">
+                                    <i class="fa-solid fa-circle-info"></i>
+                                    <span>Acceso Libre / Festival Sound City</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
             </div>
         </div>
         <div class="footer">
@@ -217,5 +358,6 @@
             </p>
         </div>
     </div>
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
 </body>
 </html>
