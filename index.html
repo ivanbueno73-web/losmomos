@@ -13,7 +13,7 @@
     <meta property="og:url" content="https://losmonosmusic.com">
     <meta property="og:image" content="https://losmonosmusic.com/imagen_recortada.jpg">
     <!-- Color principal del navegador -->
-    <meta name="theme-color" content="#FF4500">
+    <meta name="theme-color" content="#49e3f9">
     <meta name="apple-mobile-web-app-status-bar-style" content="black">
     <style>
         @import url('https://fonts.cdnfonts.com/css/lemonmilk');
@@ -21,11 +21,11 @@
         body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; background-color: #080808; background-image: radial-gradient(circle at top, #161616 0%, #080808 70%); color: #e5e5e5; line-height: 1.7; margin: 0; padding: 0; min-height: 100vh; display: flex; flex-direction: column; justify-content: center; }
         .container { width: 100%; max-width: 1300px; margin: 0 auto; background-color: #121212; box-shadow: 0 20px 50px rgba(0,0,0,0.8); border: 1px solid rgba(255, 255, 255, 0.03); overflow: hidden; transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1); }
         @media (min-width: 768px) { .container { margin: 40px auto; border-radius: 12px; } }
-        .header { background-color: #000000; color: #ffffff; padding: 40px 20px; text-align: center; border-bottom: 1px solid rgba(255, 69, 0, 0.25); color: #b3b3b3 !important; }
-        .header h1 { font-family: 'Lemon/Milk light', sans-serif; margin: 0; font-size: clamp(24px, 5vw, 36px); letter-spacing: 4px; background: linear-gradient(to right, #FF4500, #FF4500); -webkit-background-clip: text; -webkit-text-fill-color: transparent; text-shadow: 0 2px 10px rgba(255, 69, 0, 0.15); }
+        .header { background-color: #000000; color: #ffffff; padding: 40px 20px; text-align: center; border-bottom: 1px solid rgba(73, 227, 249, 0.25); color: #b3b3b3 !important; }
+        .header h1 { font-family: 'Lemon/Milk light', sans-serif; margin: 0; font-size: clamp(24px, 5vw, 36px); letter-spacing: 4px; background: linear-gradient(to right, #49e3f9, #e51bb2); -webkit-background-clip: text; -webkit-text-fill-color: transparent; text-shadow: 0 2px 10px rgba(229, 27, 178, 0.15); }
         .header p { margin: 10px 0 0; font-size: clamp(11px, 2.5vw, 15px); color: #a3a3a3; letter-spacing: 2px; text-transform: uppercase; }
         
-        .hero-image { width: 100%; display: block; position: relative; overflow: hidden; border-bottom: 4px solid #FF4500; line-height: 0; }
+        .hero-image { width: 100%; display: block; position: relative; overflow: hidden; border-bottom: 4px solid #e51bb2; line-height: 0; }
         .hero-image::after { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(to bottom, rgba(0,0,0,0.4) 0%, transparent 100%); pointer-events: none; }
         .hero-image img { width: 100%; height: auto; display: block; object-fit: cover; transition: transform 0.6s ease; }
         .hero-image:hover img { transform: scale(1.02); }
@@ -37,24 +37,24 @@
         
         .video-container { width: 100%; margin: 35px auto; border-radius: 8px; overflow: hidden; background-color: #000; line-height: 0; box-shadow: 0 15px 35px rgba(0,0,0,0.6); border: 1px solid rgba(255, 255, 255, 0.05); }
         .video-container video { width: 100%; height: auto; display: block; }
-        .proposal-section { margin: 45px 0; background-color: #161616; border: 1px solid rgba(255, 69, 0, 0.15); border-radius: 12px; padding: 30px 25px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); }
-        .proposal-section .section-title { font-family: 'Lemon/Milk light', sans-serif; font-size: clamp(15px, 2.2vw, 19px); color: #FF4500; margin: 0 0 6px 0; letter-spacing: 1.5px; text-transform: uppercase; text-align: center; }
+        .proposal-section { margin: 45px 0; background-color: #161616; border: 1px solid rgba(73, 227, 249, 0.2); border-radius: 12px; padding: 30px 25px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); }
+        .proposal-section .section-title { font-family: 'Lemon/Milk light', sans-serif; font-size: clamp(15px, 2.2vw, 19px); color: #49e3f9; margin: 0 0 6px 0; letter-spacing: 1.5px; text-transform: uppercase; text-align: center; }
         .proposal-section .section-subtitle { font-size: 11px; color: #888888; text-align: center; text-transform: uppercase; letter-spacing: 2px; margin: 0 0 30px 0; font-weight: bold; }
         .proposal-grid { display: grid; grid-template-columns: 1fr; gap: 20px; }
         @media (min-width: 650px) { .proposal-grid { grid-template-columns: repeat(2, 1fr); } .proposal-card.full-width { grid-column: span 2; } }
         .proposal-card { background-color: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.05); border-radius: 8px; padding: 20px; transition: transform 0.3s ease, border-color 0.3s ease; }
-        .proposal-card:hover { transform: translateY(-2px); border-color: rgba(255, 69, 0, 0.25); }
-        .proposal-card.highlight-card { background: linear-gradient(135deg, rgba(255, 69, 0, 0.05) 0%, rgba(0,0,0,0.2) 100%); border: 1px solid rgba(255, 69, 0, 0.3); }
+        .proposal-card:hover { transform: translateY(-2px); border-color: rgba(229, 27, 178, 0.3); }
+        .proposal-card.highlight-card { background: linear-gradient(135deg, rgba(73, 227, 249, 0.05) 0%, rgba(0,0,0,0.2) 100%); border: 1px solid rgba(73, 227, 249, 0.3); }
         .card-header { display: flex; align-items: center; gap: 10px; margin-bottom: 15px; border-bottom: 1px solid rgba(255, 255, 255, 0.05); padding-bottom: 10px; }
-        .card-header i { color: #FF4500; font-size: 18px; }
+        .card-header i { color: #e51bb2; font-size: 18px; }
         .card-header h3 { margin: 0; font-size: 13px; font-weight: bold; color: #ffffff; letter-spacing: 0.5px; text-transform: uppercase; }
         .card-body p { font-size: 14px !important; color: #b3b3b3 !important; margin-bottom: 12px !important; line-height: 1.6 !important; }
         .card-body p:last-child { margin-bottom: 0 !important; }
         .card-body p strong { color: #ffffff; }
-        .highlight-text { color: #e5e5e5; font-style: italic; background-color: rgba(255, 69, 0, 0.08); padding: 2px 6px; border-radius: 4px; }
-        .cache-badge { display: flex; align-items: center; justify-content: space-between; background-color: rgba(255, 69, 0, 0.15); border: 1px solid rgba(255, 69, 0, 0.3); padding: 12px 18px; border-radius: 6px; margin-bottom: 15px; }
+        .highlight-text { color: #e5e5e5; font-style: italic; background-color: rgba(73, 227, 249, 0.1); padding: 2px 6px; border-radius: 4px; }
+        .cache-badge { display: flex; align-items: center; justify-content: space-between; background-color: rgba(73, 227, 249, 0.08); border: 1px solid rgba(73, 227, 249, 0.25); padding: 12px 18px; border-radius: 6px; margin-bottom: 15px; }
         .cache-label { font-weight: bold; color: #ffffff; font-size: 13px; text-transform: uppercase; letter-spacing: 0.5px; }
-        .cache-value { font-size: 20px; font-weight: 800; color: #FF4500; }
+        .cache-value { font-size: 20px; font-weight: 800; color: #49e3f9; }
         .revision-text { font-size: 13px !important; }
         .revision-text small { display: block; margin-top: 8px; color: #888888; line-height: 1.4; }
         
@@ -73,8 +73,8 @@
         
         .concert-card {
             background: linear-gradient(135deg, rgba(20, 20, 20, 0.95) 0%, rgba(10, 10, 10, 0.98) 100%);
-            border: 1px solid rgba(255, 69, 0, 0.3);
-            box-shadow: 0 15px 35px rgba(0,0,0,0.7), 0 0 15px rgba(255, 69, 0, 0.05);
+            border: 1px solid rgba(73, 227, 249, 0.3);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.7), 0 0 15px rgba(73, 227, 249, 0.05);
             border-radius: 12px;
             padding: 25px;
             margin-top: 40px;
@@ -103,13 +103,13 @@
             width: 100%;
             max-width: 170px;
             border-radius: 8px;
-            border: 2px solid rgba(255, 69, 0, 0.4);
+            border: 2px solid rgba(229, 27, 178, 0.5);
             box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
             transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s ease;
         }
         .concert-poster:hover {
             transform: scale(1.04) rotate(1deg);
-            border-color: #FF4500;
+            border-color: #e51bb2;
         }
         .concert-details {
             flex: 1;
@@ -120,15 +120,15 @@
         .concert-badge {
             display: inline-block;
             align-self: flex-start;
-            background-color: rgba(255, 69, 0, 0.15);
-            color: #FF4500;
+            background-color: rgba(229, 27, 178, 0.12);
+            color: #e51bb2;
             font-size: 10px;
             font-weight: 800;
             text-transform: uppercase;
             letter-spacing: 2px;
             padding: 5px 12px;
             border-radius: 20px;
-            border: 1px solid rgba(255, 69, 0, 0.3);
+            border: 1px solid rgba(229, 27, 178, 0.3);
         }
         @media (max-width: 599px) {
             .concert-badge {
@@ -149,7 +149,7 @@
         }
         .concert-subtitle {
             font-size: clamp(14px, 1.8vw, 17px);
-            color: #FF4500;
+            color: #49e3f9;
             margin: 0;
             font-weight: 700;
             letter-spacing: 1px;
@@ -169,23 +169,23 @@
             font-size: 14px;
         }
         .concert-info-item i {
-            color: #FF4500;
+            color: #e51bb2;
             font-size: 16px;
             width: 20px;
             text-align: center;
         }
         
-        .footer { background-color: #0b0b0b; padding: 50px 30px; text-align: center; font-size: 14px; color: #888888; border-top: 4px solid #FF4500; }
+        .footer { background-color: #0b0b0b; padding: 50px 30px; text-align: center; font-size: 14px; color: #888888; border-top: 4px solid #e51bb2; }
         .footer-promo { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: clamp(10px, 2.2vw, 12px); font-weight: 300; letter-spacing: 4px; text-transform: uppercase; color: rgba(255, 255, 255, 0.8); margin: 0 auto 25px auto; max-width: 90%; text-shadow: none; line-height: 1.6; }
         .social-icons { margin-bottom: 25px; }
         .social-icons a { display: inline-block; margin: 0 15px; text-decoration: none; color: #ffffff; font-size: 24px; transition: transform 0.3s, color 0.3s; }
-        .social-icons a:hover { color: #FF4500; transform: translateY(-4px) scale(1.15); }
+        .social-icons a:hover { color: #49e3f9; transform: translateY(-4px) scale(1.15); }
         .footer-divider { height: 1px; background: linear-gradient(to right, transparent, #2c2c2c, transparent); width: 80%; margin: 30px auto; }
         .contact-list { display: flex; flex-direction: column; gap: 15px; align-items: center; }
         @media (min-width: 768px) { .contact-list { flex-direction: row; justify-content: center; flex-wrap: wrap; gap: 20px; } .contact-item { max-width: none; width: auto; } }
         .contact-item { color: #b3b3b3; text-decoration: none; font-size: 15px; letter-spacing: 0.5px; transition: all 0.3s; display: flex; align-items: center; justify-content: center; gap: 12px; padding: 8px 16px; border-radius: 30px; background-color: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.05); width: 100%; max-width: 320px; }
-        .contact-item:hover { color: #ffffff; background-color: rgba(255, 69, 0, 0.1); border-color: rgba(255, 69, 0, 0.3); transform: translateY(-2px); }
-        .contact-item i { color: #FF4500; font-size: 16px; width: 20px; text-align: center; }
+        .contact-item:hover { color: #ffffff; background-color: rgba(73, 227, 249, 0.08); border-color: rgba(73, 227, 249, 0.3); transform: translateY(-2px); }
+        .contact-item i { color: #e51bb2; font-size: 16px; width: 20px; text-align: center; }
     </style>
 </head>
 <body>
@@ -195,7 +195,7 @@
             <p>Rock &bull; Indie &bull; Pop | Cantabria</p>
         </div>
         <div class="hero-image">
-            <img src="https://losmonosmusic.com/imagen_recortada.jpg" alt="Imagén del grupo musical LOSMONOS" onerror="this.src='https://placehold.co/600x300/000000/FF4500?text=LOSMONOS+MUSIC';">
+            <img src="https://losmonosmusic.com/imagen_recortada.jpg" alt="Imagén del grupo musical LOSMONOS" onerror="this.src='https://placehold.co/600x300/000000/49e3f9?text=LOSMONOS+MUSIC';">
         </div>
         <div class="content">
             <div class="content-inner">
@@ -204,7 +204,7 @@
                     Os escribimos para presentaros el regreso de <strong>LOSMONOS</strong>, la banda cántabra que vuelve a los escenarios con una propuesta cargada de energía, buenas melodías y decibelios.
                 </p>
                 
-                <h2 style="font-family: 'Lemon/Milk light', sans-serif; font-size: clamp(18px, 2.5vw, 22px); color: #FF4500; margin-top: 40px; margin-bottom: 15px; letter-spacing: 2px; text-transform: uppercase;">Trayectoria y Experiencia</h2>
+                <h2 style="font-family: 'Lemon/Milk light', sans-serif; font-size: clamp(18px, 2.5vw, 22px); color: #e51bb2; margin-top: 40px; margin-bottom: 15px; letter-spacing: 2px; text-transform: uppercase;">Trayectoria y Experiencia</h2>
                 <p>
                     La solidez de <strong>LOSMONOS</strong> en el escenario es el resultado de años de recorrido en la escena musical nacional. Nuestra música ha tenido presencia en los principales medios del país, sonando en emisoras de referencia como <strong>Cadena 100</strong> y <strong>Los 40 Principales</strong>, además de aparecer en canales especializados como <strong>Sol Música</strong> y <strong>40 Latinos</strong>.
                 </p>
@@ -234,7 +234,7 @@
                             <div class="card-body">
                                 <p><strong>Formato:</strong> 5 músicos en escenario. Formato eléctrico, con posibilidad de adaptación a formato acústico según las necesidades del evento.</p>
                                 <p><strong>Duración del Show:</strong> 1 hora y 30 minutos de música en vivo, con un repertorio dinámico y adaptable tanto a festivales y programaciones culturales como a eventos privados o corporativos.</p>
-                                <p><strong><i class="fa-solid fa-users" style="color: #FF4500; margin-right: 8px;"></i>LOSMONOS son:</strong></p>
+                                <p><strong><i class="fa-solid fa-users" style="color: #49e3f9; margin-right: 8px;"></i>LOSMONOS son:</strong></p>
                                 <p>Rodol. Bajo y coros.<br>
                                 Iván. Guitarra y coros.<br>
                                 Aris. Guitarra y coros.<br>
@@ -274,11 +274,11 @@
                     Quedamos a vuestra entera disposición para enviaros breve Bio, un Dossier técnico (rider) más detallado o charlar sobre disponibilidad.
                 </p>
                 <p>Un saludo y ¡mucho ruido!</p>
-                <p style="color: #FF4500; font-size: 1.1em; margin-bottom: 35px;"><strong>LOSMONOS</strong><br>
+                <p style="color: #e51bb2; font-size: 1.1em; margin-bottom: 35px;"><strong>LOSMONOS</strong><br>
                 <span style="font-size: 0.8em; color: #888; text-transform: uppercase; letter-spacing: 1px;">Cantabria, España</span></p>
                 
                 <div class="proposal-card highlight-card" style="margin-top: 40px; margin-bottom: 40px;">
-                    <div class="card-header" style="border-bottom: 1px solid rgba(255, 69, 0, 0.25); padding-bottom: 12px; margin-bottom: 20px;">
+                    <div class="card-header" style="border-bottom: 1px solid rgba(73, 227, 249, 0.25); padding-bottom: 12px; margin-bottom: 20px;">
                         <i class="fa-solid fa-headphones"></i>
                         <h3>PODÉIS OÍR Y VER a LOSMONOS:</h3>
                     </div>
@@ -299,13 +299,13 @@
 
                 <!-- NUEVO APARTADO: PRÓXIMOS CONCIERTOS -->
                 <div class="concert-card">
-                    <div class="card-header" style="border-bottom: 1px solid rgba(255, 69, 0, 0.25); padding-bottom: 12px; margin-bottom: 20px;">
-                        <i class="fa-solid fa-calendar-star" style="color: #FF4500;"></i>
+                    <div class="card-header" style="border-bottom: 1px solid rgba(73, 227, 249, 0.25); padding-bottom: 12px; margin-bottom: 20px;">
+                        <i class="fa-solid fa-calendar-star" style="color: #e51bb2;"></i>
                         <h3 style="margin: 0; font-size: 13px; font-weight: bold; color: #ffffff; letter-spacing: 0.5px; text-transform: uppercase;">PRÓXIMOS CONCIERTOS</h3>
                     </div>
                     <div class="concert-flex">
                         <div class="concert-poster-wrapper">
-                            <img src="https://raw.githubusercontent.com/ivanbueno73-web/losmomos/refs/heads/main/sound-city-2026.webp" alt="Cartel LOSMONOS en Sound City" class="concert-poster" onerror="this.src='https://placehold.co/200x280/000000/FF4500?text=SOUND+CITY+2026';">
+                            <img src="https://raw.githubusercontent.com/ivanbueno73-web/losmomos/refs/heads/main/sound-city-2026.webp" alt="Cartel LOSMONOS en Sound City" class="concert-poster" onerror="this.src='https://placehold.co/200x280/000000/49e3f9?text=SOUND+CITY+2026';">
                         </div>
                         <div class="concert-details">
                             <span class="concert-badge">FECHA CONFIRMADA</span>
